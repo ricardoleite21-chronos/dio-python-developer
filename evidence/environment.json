@@ -1,0 +1,34 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux",
+  "versions": {
+    "Flask": "3.1.2",
+    "Django": "5.2.9",
+    "SQLAlchemy": "2.0.45",
+    "pymongo": "4.15.5",
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "Pillow": "12.0.0",
+    "requests": "2.32.5",
+    "pytest": "9.0.2",
+    "pytest-cov": "7.0.0",
+    "mongomock": "4.3.0",
+    "build": "1.3.0"
+  },
+  "dataset": "synthetic",
+  "native_mongo": {
+    "status": "passed",
+    "version": "7.0.16",
+    "engine": "wiredTiger",
+    "listen": "127.0.0.1:27091",
+    "unix_socket": false,
+    "dbpath": "isolated writable workspace",
+    "authentication": "disabled for loopback-only temporary test"
+  },
+  "docker": "runtime unavailable",
+  "x_api": "contract tests only; no live token",
+  "github_public_live": {
+    "status": "not validated",
+    "exception": "HTTPError"
+  }
+}

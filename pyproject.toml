@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retailops-python-lab"
+version = "1.0.0"
+description = "Educational DataOps and Python backend lab"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "Flask==3.1.2", "Django==5.2.9", "SQLAlchemy==2.0.45",
+    "pymongo==4.15.5", "pandas==2.2.3", "numpy==2.2.6", "Pillow==12.0.0", "requests==2.32.5"
+]
+[project.scripts]
+retailops = "dataops_lab.cli:main"
+dio-imageops = "imageops.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dataops_lab*", "imageops*", "retail_dashboard*"]
+
+[tool.setuptools.package-data]
+retail_dashboard = ["templates/retail_dashboard/*.html"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["mongo: requires a native MongoDB server (MONGO_TEST_URI)"]

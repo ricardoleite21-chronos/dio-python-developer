@@ -1,0 +1,307 @@
+{
+  "dataset": "synthetic",
+  "first": {
+    "run_id": "20028618-3002-4b4f-bc17-f45fa8ed5a26",
+    "created_at": "2026-12-17T22:52:35.009518+00:00",
+    "source_sha256": "d6f88eff622e001be0e03a7287919b2d7a4772a1b896d8a3fcc0df52efcda325",
+    "read_rows": 210,
+    "accepted": 200,
+    "rejected": 5,
+    "duplicate": 5,
+    "inserted": 200,
+    "unchanged": 0,
+    "conflicts": 1
+  },
+  "rerun": {
+    "run_id": "fa7b8588-4400-4f6d-8414-99aa6628f1d0",
+    "created_at": "2026-12-17T22:52:35.030887+00:00",
+    "source_sha256": "d6f88eff622e001be0e03a7287919b2d7a4772a1b896d8a3fcc0df52efcda325",
+    "read_rows": 210,
+    "accepted": 200,
+    "rejected": 5,
+    "duplicate": 5,
+    "inserted": 0,
+    "unchanged": 200,
+    "conflicts": 1
+  },
+  "analytics": {
+    "events": 200,
+    "sales_cents": 4163410,
+    "refunds_cents": 519298,
+    "net_cents": 3644112,
+    "daily": [
+      {
+        "day": "2025-01-01",
+        "sales_cents": 108707,
+        "refunds_cents": 104782,
+        "net_cents": 3925
+      },
+      {
+        "day": "2025-01-02",
+        "sales_cents": 207604,
+        "refunds_cents": 0,
+        "net_cents": 207604
+      },
+      {
+        "day": "2025-01-03",
+        "sales_cents": 165269,
+        "refunds_cents": 0,
+        "net_cents": 165269
+      },
+      {
+        "day": "2025-01-04",
+        "sales_cents": 103444,
+        "refunds_cents": 41920,
+        "net_cents": 61524
+      },
+      {
+        "day": "2025-01-05",
+        "sales_cents": 139449,
+        "refunds_cents": 0,
+        "net_cents": 139449
+      },
+      {
+        "day": "2025-01-06",
+        "sales_cents": 175199,
+        "refunds_cents": 0,
+        "net_cents": 175199
+      },
+      {
+        "day": "2025-01-07",
+        "sales_cents": 95683,
+        "refunds_cents": 22028,
+        "net_cents": 73655
+      },
+      {
+        "day": "2025-01-08",
+        "sales_cents": 191850,
+        "refunds_cents": 0,
+        "net_cents": 191850
+      },
+      {
+        "day": "2025-01-09",
+        "sales_cents": 203944,
+        "refunds_cents": 0,
+        "net_cents": 203944
+      },
+      {
+        "day": "2025-01-10",
+        "sales_cents": 86315,
+        "refunds_cents": 53307,
+        "net_cents": 33008
+      },
+      {
+        "day": "2025-01-11",
+        "sales_cents": 141488,
+        "refunds_cents": 0,
+        "net_cents": 141488
+      },
+      {
+        "day": "2025-01-12",
+        "sales_cents": 152422,
+        "refunds_cents": 0,
+        "net_cents": 152422
+      },
+      {
+        "day": "2025-01-13",
+        "sales_cents": 72165,
+        "refunds_cents": 66199,
+        "net_cents": 5966
+      },
+      {
+        "day": "2025-01-14",
+        "sales_cents": 193195,
+        "refunds_cents": 0,
+        "net_cents": 193195
+      },
+      {
+        "day": "2025-01-15",
+        "sales_cents": 158180,
+        "refunds_cents": 0,
+        "net_cents": 158180
+      },
+      {
+        "day": "2025-01-16",
+        "sales_cents": 140630,
+        "refunds_cents": 34880,
+        "net_cents": 105750
+      },
+      {
+        "day": "2025-01-17",
+        "sales_cents": 173278,
+        "refunds_cents": 0,
+        "net_cents": 173278
+      },
+      {
+        "day": "2025-01-18",
+        "sales_cents": 137461,
+        "refunds_cents": 0,
+        "net_cents": 137461
+      },
+      {
+        "day": "2025-01-19",
+        "sales_cents": 112456,
+        "refunds_cents": 98575,
+        "net_cents": 13881
+      },
+      {
+        "day": "2025-01-20",
+        "sales_cents": 187352,
+        "refunds_cents": 0,
+        "net_cents": 187352
+      },
+      {
+        "day": "2025-01-21",
+        "sales_cents": 182855,
+        "refunds_cents": 0,
+        "net_cents": 182855
+      },
+      {
+        "day": "2025-01-22",
+        "sales_cents": 122121,
+        "refunds_cents": 19073,
+        "net_cents": 103048
+      },
+      {
+        "day": "2025-01-23",
+        "sales_cents": 64141,
+        "refunds_cents": 0,
+        "net_cents": 64141
+      },
+      {
+        "day": "2025-01-24",
+        "sales_cents": 154425,
+        "refunds_cents": 0,
+        "net_cents": 154425
+      },
+      {
+        "day": "2025-01-25",
+        "sales_cents": 113361,
+        "refunds_cents": 46287,
+        "net_cents": 67074
+      },
+      {
+        "day": "2025-01-26",
+        "sales_cents": 146750,
+        "refunds_cents": 0,
+        "net_cents": 146750
+      },
+      {
+        "day": "2025-01-27",
+        "sales_cents": 127862,
+        "refunds_cents": 0,
+        "net_cents": 127862
+      },
+      {
+        "day": "2025-01-28",
+        "sales_cents": 99506,
+        "refunds_cents": 32247,
+        "net_cents": 67259
+      },
+      {
+        "day": "2025-01-29",
+        "sales_cents": 112781,
+        "refunds_cents": 0,
+        "net_cents": 112781
+      },
+      {
+        "day": "2025-01-30",
+        "sales_cents": 93517,
+        "refunds_cents": 0,
+        "net_cents": 93517
+      }
+    ],
+    "stores": [
+      {
+        "store": "centro",
+        "sales_cents": 1168769,
+        "refunds_cents": 317754,
+        "net_cents": 851015
+      },
+      {
+        "store": "norte",
+        "sales_cents": 1444469,
+        "refunds_cents": 69611,
+        "net_cents": 1374858
+      },
+      {
+        "store": "sul",
+        "sales_cents": 1550172,
+        "refunds_cents": 131933,
+        "net_cents": 1418239
+      }
+    ]
+  },
+  "procedural": {
+    "balance_cents": 16500,
+    "statement": [
+      {
+        "operation": "deposit",
+        "amount_cents": 20000,
+        "balance_cents": 20000
+      },
+      {
+        "operation": "withdraw",
+        "amount_cents": 5500,
+        "balance_cents": 14500
+      },
+      {
+        "operation": "deposit",
+        "amount_cents": 2000,
+        "balance_cents": 16500
+      }
+    ]
+  },
+  "collections": {
+    "customers": {
+      "demo-001": {
+        "label": "Loja Exemplo",
+        "balance_cents": 15000,
+        "entries": [
+          [
+            "deposit",
+            20000,
+            20000
+          ],
+          [
+            "withdraw",
+            5000,
+            15000
+          ]
+        ]
+      }
+    },
+    "types": [
+      "deposit",
+      "withdraw"
+    ]
+  },
+  "oop_balance_cents": 15000,
+  "ledger": {
+    "id": "sample-store",
+    "label": "Loja Exemplo",
+    "balance_cents": 15000
+  },
+  "imageops": {
+    "width": 480,
+    "height": 240,
+    "mode": "L",
+    "histogram_total": 115200
+  },
+  "mongo": {
+    "first": {
+      "expected": 200,
+      "matched": 200,
+      "equal": true,
+      "upserted": 200,
+      "modified": 0
+    },
+    "rerun": {
+      "expected": 200,
+      "matched": 200,
+      "equal": true,
+      "upserted": 0,
+      "modified": 0
+    }
+  }
+}

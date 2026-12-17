@@ -1,0 +1,41 @@
+{
+  "native": true,
+  "server_version": "7.0.16",
+  "git_version": "18b949444cfdaa88e30b0e10243bc18268251c1f",
+  "ping": 1.0,
+  "engine": "wiredTiger",
+  "mongo": {
+    "first": {
+      "expected": 200,
+      "matched": 200,
+      "equal": true,
+      "upserted": 200,
+      "modified": 0
+    },
+    "rerun": {
+      "expected": 200,
+      "matched": 200,
+      "equal": true,
+      "upserted": 0,
+      "modified": 0
+    }
+  },
+  "count": 200,
+  "matches_sqlite_exactly": true,
+  "aggregation": [
+    {
+      "_id": "refund",
+      "cents": 519298,
+      "count": 23
+    },
+    {
+      "_id": "sale",
+      "cents": 4163410,
+      "count": 177
+    }
+  ],
+  "persistence_after_clean_restart": {
+    "count": 200,
+    "exact_match": true
+  }
+}

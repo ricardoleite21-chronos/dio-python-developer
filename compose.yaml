@@ -1,0 +1,45 @@
+services:
+  mongo:
+    image: mongo:7.0
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME:?configure .env}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD:?configure .env}
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  lab:
+    build: .
+    profiles: [tools]
+    environment:
+      MONGO_URI: mongodb://${MONGO_INITDB_ROOT_USERNAME}:${MONGO_INITDB_ROOT_PASSWORD}@mongo:27017/?authSource=admin
+    volumes:
+      - lab_data:/app/var
+    depends_on:
+      mongo:
+        condition: service_healthy
+  api:
+    build: .
+    command: ["python", "-m", "dataops_lab.flask_api"]
+    environment:
+      RETAILOPS_DB: /app/var/retailops.sqlite
+      RETAILOPS_API_KEY: ${RETAILOPS_API_KEY:?configure .env}
+      RETAILOPS_HOST: 0.0.0.0
+    volumes:
+      - lab_data:/app/var
+    ports: ["127.0.0.1:5000:5000"]
+  dashboard:
+    build: .
+    command: ["python", "manage.py", "runserver", "0.0.0.0:8000", "--noreload"]
+    environment:
+      RETAILOPS_DB: /app/var/retailops.sqlite
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?configure .env}
+    volumes:
+      - lab_data:/app/var
+    ports: ["127.0.0.1:8000:8000"]
+volumes:
+  lab_data:
+  mongo_data:

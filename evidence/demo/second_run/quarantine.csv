@@ -1,0 +1,6 @@
+line,event_id,day,store,kind,channel,amount_cents,reason
+207,EV-0000,2025-01-01,norte,refund,loja,999,conflict_in_file
+208,BAD-1,2025-02-30,norte,sale,online,27863,invalid_date
+209,BAD-2,2025-01-03,centro,sale,loja,-30,invalid_amount
+210,BAD-3,2025-01-04,norte,other,loja,23881,invalid_kind
+211,,2025-01-05,norte,sale,loja,3440,invalid_id

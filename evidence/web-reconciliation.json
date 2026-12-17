@@ -1,0 +1,13 @@
+{
+  "django_status": 200,
+  "flask_status": 200,
+  "same_analytics": true,
+  "dashboard_status": 200,
+  "flask_without_key": 401,
+  "totals": {
+    "events": 200,
+    "sales_cents": 4163410,
+    "refunds_cents": 519298,
+    "net_cents": 3644112
+  }
+}

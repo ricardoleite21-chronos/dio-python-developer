@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetailOps | Monitor analítico</title>
+<style>
+:root{color-scheme:light;--ink:#142a3b;--muted:#617788;--accent:#087c78;--line:#dce5eb}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f9;font:15px system-ui,sans-serif;color:var(--ink)}
+header{background:#102d40;color:white;padding:26px 6vw}header h1{margin:0;font-size:30px}header p{margin:8px 0 0;color:#c3d6df}
+main{max-width:1280px;margin:auto;padding:32px 5vw}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.card,section{background:white;border:1px solid var(--line);border-radius:12px;padding:22px}.card small{color:var(--muted)}
+.card strong{display:block;font-size:25px;margin-top:8px;font-variant-numeric:tabular-nums}section{margin-top:22px}
+h2{margin:0 0 18px;font-size:19px}.chart{display:grid;grid-template-columns:repeat(30,minmax(12px,1fr));gap:5px;align-items:end;height:210px;overflow:auto}
+.column{display:flex;flex-direction:column;justify-content:end;height:200px;min-width:12px}
+.track{height:170px;display:flex;align-items:end;background:#edf4f4;border-radius:3px}.bar{background:var(--accent);width:100%;border-radius:3px}
+.day{font-size:10px;color:var(--muted);margin-top:4px;text-align:center}
+table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:12px;border-bottom:1px solid var(--line)}td:not(:first-child),th:not(:first-child){text-align:right}footer{color:var(--muted);margin-top:22px}a{color:var(--accent)}
+@media(max-width:600px){main{padding:18px}.chart{min-width:520px}.scroll{overflow-x:auto}table{min-width:480px}}
+</style></head>
+<body><header><h1>RetailOps Analytics</h1><p>Visão de vendas e devoluções · dados sintéticos de laboratório</p></header>
+<main><div class="kpis">
+<div class="card"><small>Eventos válidos</small><strong>{{ stats.events }}</strong></div>
+<div class="card"><small>Vendas brutas</small><strong>{{ sales }}</strong></div>
+<div class="card"><small>Devoluções</small><strong>{{ refunds }}</strong></div>
+<div class="card"><small>Receita líquida</small><strong>{{ net }}</strong></div>
+</div>
+<section><h2>Vendas diárias</h2><div class="scroll"><div class="chart" role="img" aria-label="Barras de vendas por dia">
+{% for r in daily %}<div class="column" title="{{ r.day }}: {{ r.sales }}"><div class="track"><div class="bar" style="height:{{ r.percent }}%"></div></div><div class="day">{{ r.day|slice:"8:" }}</div></div>{% empty %}<p>Execute o pipeline para carregar eventos.</p>{% endfor %}
+</div></div></section>
+<section><h2>Resultado por unidade</h2><div class="scroll"><table><thead><tr><th>Unidade</th><th>Vendas</th><th>Devoluções</th><th>Líquido</th></tr></thead><tbody>{% for r in stores %}<tr><td>{{ r.store|capfirst }}</td><td>{{ r.sales }}</td><td>{{ r.refunds }}</td><td>{{ r.net }}</td></tr>{% endfor %}</tbody></table></div></section>
+<footer>Laboratório educacional · <a href="/api/summary">Dados agregados em JSON</a></footer></main></body></html>

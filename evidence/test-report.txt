@@ -1,0 +1,29 @@
+....................                                                     [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                           Stmts   Miss  Cover   Missing
+------------------------------------------------------------
+dataops_lab/__init__.py            1      0   100%
+dataops_lab/cli.py                79      2    97%   90, 116
+dataops_lab/domain.py             41      0   100%
+dataops_lab/etl.py                98      1    99%   58
+dataops_lab/external.py           19      0   100%
+dataops_lab/flask_api.py          56      1    98%   83
+dataops_lab/fundamentals.py       28      0   100%
+dataops_lab/mongo_sync.py         19      0   100%
+dataops_lab/security.py           16      0   100%
+dataops_lab/service.py            64      0   100%
+dataops_lab/storage.py            32      0   100%
+dataops_lab/structures.py         28      0   100%
+imageops/__init__.py              14      1    93%   13
+imageops/cli.py                   13      1    92%   18
+retail_dashboard/__init__.py       0      0   100%
+retail_dashboard/models.py        11      0   100%
+retail_dashboard/settings.py      13      0   100%
+retail_dashboard/urls.py           3      0   100%
+retail_dashboard/views.py         25      0   100%
+------------------------------------------------------------
+TOTAL                            560      6    99%
+Required test coverage of 80% reached. Total coverage: 98.93%
+20 passed in 2.46s
