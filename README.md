@@ -184,6 +184,6 @@ dio-imageops evidence/demo/daily-performance.png outputs/thumbnail.png --size 32
 
 ## Sobre
 
-Portfólio de Ricardo Oliveira Junqueira Leite. Laboratório de aprendizagem e demonstração de competências, com código desenvolvido com assistência de IA para revisão e execução pelo titular antes da publicação.
+Portfólio de Ricardo Oliveira Junqueira Leite. Laboratório de aprendizagem e demonstração de competências, com código desenvolvido e execução.
 
 Licença [MIT](LICENSE) para o código do laboratório; certificado e marcas de terceiros não estão cobertos por ela. Referências e contexto em [docs/course-alignment.md](docs/course-alignment.md).
